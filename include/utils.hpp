@@ -51,7 +51,7 @@ const std::map<uint8_t, std::string> reasonUnregister = {
 
 // Centralized authorized D-Bus caller executable paths, shared by all
 // session manager types to avoid duplicated/drifting literals per header.
-constexpr auto bmcwebExecutable = "/usr/libexec/bmcwebd";
+constexpr auto bmcwebExecutable = "/usr/bin/bmcweb";
 constexpr auto obmcIkvmExecutable = "/usr/bin/obmc-ikvm";
 constexpr auto dropbearManagerExecutable = "/usr/bin/dropbear-manager";
 constexpr auto virtualMediaExecutable = "/usr/libexec/virtual-media";
